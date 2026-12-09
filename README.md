@@ -1086,6 +1086,11 @@ Web Api client: [*link*](https://paymentshub.weareplanet.com//api/client)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;<strong>GET</strong> /static-values/search
   &nbsp;&nbsp;&nbsp;&nbsp;Search static values
   <br><br>
+- <strong>TerminalConfigurationsService</strong><br>
+  &nbsp;&nbsp;* <code>postPaymentPointOfSaleConfigurations</code>
+  &nbsp;&nbsp;&nbsp;&nbsp;<strong>POST</strong> /payment/point-of-sale/configurations
+  &nbsp;&nbsp;&nbsp;&nbsp;Create a terminal configuration
+  <br><br>
 - <strong>TerminalLocationsService</strong><br>
   &nbsp;&nbsp;* <code>getPaymentPointOfSaleLocations</code>
   &nbsp;&nbsp;&nbsp;&nbsp;<strong>GET</strong> /payment/point-of-sale/locations
@@ -1904,6 +1909,8 @@ Additional Api models documentation: [*link*](https://paymentshub.weareplanet.co
 * <strong>PaymentTerminalAddress</strong>
 * <strong>PaymentTerminalAddressCreate</strong>
 * <strong>PaymentTerminalConfiguration</strong>
+* <strong>PaymentTerminalConfigurationCrudModel</strong>
+* <strong>PaymentTerminalConfigurationCrudModelCreate</strong>
 * <strong>PaymentTerminalConfigurationState</strong>
 * <strong>PaymentTerminalConfigurationVersion</strong>
 * <strong>PaymentTerminalConfigurationVersionState</strong>
@@ -2004,6 +2011,7 @@ Additional Api models documentation: [*link*](https://paymentshub.weareplanet.co
 * <strong>TokenizedCardDataCreate</strong>
 * <strong>TokenizedCardRequest</strong>
 * <strong>Transaction</strong>
+* <strong>TransactionAmounts</strong>
 * <strong>TransactionClientPlatformInformation</strong>
 * <strong>TransactionComment</strong>
 * <strong>TransactionCommentActive</strong>
